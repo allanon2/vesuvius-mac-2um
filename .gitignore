@@ -4,3 +4,5 @@ out/
 *.zarr/
 *.tif
 .DS_Store
+align-out/
+check/

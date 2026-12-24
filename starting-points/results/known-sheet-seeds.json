@@ -1,0 +1,482 @@
+[
+ {
+  "name": "prize-0",
+  "group": "prize",
+  "x": 5476,
+  "y": 2525,
+  "z": 12162,
+  "off_known": 0.69
+ },
+ {
+  "name": "six-0",
+  "group": "six",
+  "x": 2943,
+  "y": 4545,
+  "z": 2336,
+  "off_known": 0.16
+ },
+ {
+  "name": "prize-1",
+  "group": "prize",
+  "x": 3750,
+  "y": 3446,
+  "z": 12102,
+  "off_known": 0.41
+ },
+ {
+  "name": "six-1",
+  "group": "six",
+  "x": 4025,
+  "y": 4584,
+  "z": 3254,
+  "off_known": 2.55
+ },
+ {
+  "name": "prize-2",
+  "group": "prize",
+  "x": 4755,
+  "y": 3316,
+  "z": 13402,
+  "off_known": 0.44
+ },
+ {
+  "name": "six-2",
+  "group": "six",
+  "x": 2156,
+  "y": 3815,
+  "z": 3112,
+  "off_known": 2.19
+ },
+ {
+  "name": "prize-3",
+  "group": "prize",
+  "x": 2469,
+  "y": 3329,
+  "z": 12429,
+  "off_known": 0.47
+ },
+ {
+  "name": "six-3",
+  "group": "six",
+  "x": 3783,
+  "y": 2963,
+  "z": 3006,
+  "off_known": 0.38
+ },
+ {
+  "name": "prize-4",
+  "group": "prize",
+  "x": 5864,
+  "y": 2578,
+  "z": 13380,
+  "off_known": 2.14
+ },
+ {
+  "name": "six-4",
+  "group": "six",
+  "x": 3717,
+  "y": 3233,
+  "z": 5104,
+  "off_known": 0.5
+ },
+ {
+  "name": "prize-5",
+  "group": "prize",
+  "x": 3679,
+  "y": 3506,
+  "z": 13207,
+  "off_known": 2.7
+ },
+ {
+  "name": "six-5",
+  "group": "six",
+  "x": 4528,
+  "y": 3286,
+  "z": 3883,
+  "off_known": 0.31
+ },
+ {
+  "name": "prize-6",
+  "group": "prize",
+  "x": 6286,
+  "y": 2898,
+  "z": 12418,
+  "off_known": 0.57
+ },
+ {
+  "name": "six-6",
+  "group": "six",
+  "x": 4060,
+  "y": 4414,
+  "z": 2141,
+  "off_known": 0.22
+ },
+ {
+  "name": "prize-7",
+  "group": "prize",
+  "x": 2930,
+  "y": 3901,
+  "z": 12931,
+  "off_known": 0.61
+ },
+ {
+  "name": "six-7",
+  "group": "six",
+  "x": 4470,
+  "y": 4103,
+  "z": 4439,
+  "off_known": 0.58
+ },
+ {
+  "name": "prize-8",
+  "group": "prize",
+  "x": 3024,
+  "y": 3834,
+  "z": 12111,
+  "off_known": 0.32
+ },
+ {
+  "name": "six-8",
+  "group": "six",
+  "x": 2789,
+  "y": 4786,
+  "z": 4620,
+  "off_known": 0.48
+ },
+ {
+  "name": "prize-9",
+  "group": "prize",
+  "x": 4131,
+  "y": 3452,
+  "z": 12690,
+  "off_known": 0.21
+ },
+ {
+  "name": "six-9",
+  "group": "six",
+  "x": 3312,
+  "y": 4649,
+  "z": 3822,
+  "off_known": 0.74
+ },
+ {
+  "name": "prize-10",
+  "group": "prize",
+  "x": 2596,
+  "y": 3347,
+  "z": 13082,
+  "off_known": 0.66
+ },
+ {
+  "name": "six-10",
+  "group": "six",
+  "x": 4709,
+  "y": 4058,
+  "z": 3488,
+  "off_known": 0.75
+ },
+ {
+  "name": "prize-11",
+  "group": "prize",
+  "x": 5788,
+  "y": 2634,
+  "z": 12722,
+  "off_known": 1.1
+ },
+ {
+  "name": "six-11",
+  "group": "six",
+  "x": 1786,
+  "y": 5061,
+  "z": 4710,
+  "off_known": 0.67
+ },
+ {
+  "name": "prize-12",
+  "group": "prize",
+  "x": 3283,
+  "y": 3520,
+  "z": 13657,
+  "off_known": 0.47
+ },
+ {
+  "name": "six-12",
+  "group": "six",
+  "x": 3851,
+  "y": 3197,
+  "z": 4308,
+  "off_known": 0.59
+ },
+ {
+  "name": "prize-13",
+  "group": "prize",
+  "x": 4965,
+  "y": 2782,
+  "z": 12017,
+  "off_known": 1.37
+ },
+ {
+  "name": "six-13",
+  "group": "six",
+  "x": 3266,
+  "y": 4774,
+  "z": 3034,
+  "off_known": 0.67
+ },
+ {
+  "name": "prize-14",
+  "group": "prize",
+  "x": 5969,
+  "y": 2737,
+  "z": 11960,
+  "off_known": 0.21
+ },
+ {
+  "name": "six-14",
+  "group": "six",
+  "x": 4577,
+  "y": 4300,
+  "z": 2728,
+  "off_known": 2.14
+ },
+ {
+  "name": "prize-15",
+  "group": "prize",
+  "x": 3143,
+  "y": 3436,
+  "z": 13125,
+  "off_known": 0.37
+ },
+ {
+  "name": "six-15",
+  "group": "six",
+  "x": 2244,
+  "y": 3915,
+  "z": 3880,
+  "off_known": 1.47
+ },
+ {
+  "name": "prize-16",
+  "group": "prize",
+  "x": 4591,
+  "y": 3303,
+  "z": 12898,
+  "off_known": 1.29
+ },
+ {
+  "name": "six-16",
+  "group": "six",
+  "x": 3121,
+  "y": 3071,
+  "z": 3330,
+  "off_known": 2.34
+ },
+ {
+  "name": "prize-17",
+  "group": "prize",
+  "x": 5175,
+  "y": 3008,
+  "z": 13429,
+  "off_known": 0.41
+ },
+ {
+  "name": "six-17",
+  "group": "six",
+  "x": 4007,
+  "y": 4442,
+  "z": 3984,
+  "off_known": 0.62
+ },
+ {
+  "name": "prize-18",
+  "group": "prize",
+  "x": 2942,
+  "y": 3298,
+  "z": 12202,
+  "off_known": 0.37
+ },
+ {
+  "name": "six-18",
+  "group": "six",
+  "x": 4428,
+  "y": 3202,
+  "z": 3177,
+  "off_known": 1.22
+ },
+ {
+  "name": "prize-19",
+  "group": "prize",
+  "x": 5126,
+  "y": 2710,
+  "z": 12469,
+  "off_known": 0.27
+ },
+ {
+  "name": "six-19",
+  "group": "six",
+  "x": 4339,
+  "y": 3121,
+  "z": 4816,
+  "off_known": 1.07
+ },
+ {
+  "name": "prize-20",
+  "group": "prize",
+  "x": 3683,
+  "y": 3455,
+  "z": 12751,
+  "off_known": 2.94
+ },
+ {
+  "name": "six-20",
+  "group": "six",
+  "x": 3446,
+  "y": 4537,
+  "z": 1848,
+  "off_known": 0.32
+ },
+ {
+  "name": "prize-21",
+  "group": "prize",
+  "x": 4222,
+  "y": 3448,
+  "z": 13119,
+  "off_known": 2.83
+ },
+ {
+  "name": "six-21",
+  "group": "six",
+  "x": 3908,
+  "y": 3179,
+  "z": 3639,
+  "off_known": 0.4
+ },
+ {
+  "name": "prize-22",
+  "group": "prize",
+  "x": 4917,
+  "y": 3061,
+  "z": 12756,
+  "off_known": 0.4
+ },
+ {
+  "name": "six-22",
+  "group": "six",
+  "x": 3556,
+  "y": 4548,
+  "z": 2510,
+  "off_known": 0.39
+ },
+ {
+  "name": "prize-23",
+  "group": "prize",
+  "x": 2815,
+  "y": 3624,
+  "z": 13293,
+  "off_known": 0.48
+ },
+ {
+  "name": "six-23",
+  "group": "six",
+  "x": 2234,
+  "y": 4411,
+  "z": 3479,
+  "off_known": 0.54
+ },
+ {
+  "name": "prize-24",
+  "group": "prize",
+  "x": 3771,
+  "y": 3561,
+  "z": 13589,
+  "off_known": 0.32
+ },
+ {
+  "name": "prize-25",
+  "group": "prize",
+  "x": 5911,
+  "y": 2686,
+  "z": 12348,
+  "off_known": 1.85
+ },
+ {
+  "name": "prize-26",
+  "group": "prize",
+  "x": 2889,
+  "y": 3379,
+  "z": 12822,
+  "off_known": 0.95
+ },
+ {
+  "name": "prize-27",
+  "group": "prize",
+  "x": 4653,
+  "y": 3026,
+  "z": 12032,
+  "off_known": 0.08
+ },
+ {
+  "name": "prize-28",
+  "group": "prize",
+  "x": 4958,
+  "y": 3149,
+  "z": 13125,
+  "off_known": 2.03
+ },
+ {
+  "name": "prize-29",
+  "group": "prize",
+  "x": 5411,
+  "y": 2589,
+  "z": 12707,
+  "off_known": 2.88
+ },
+ {
+  "name": "prize-30",
+  "group": "prize",
+  "x": 4349,
+  "y": 3319,
+  "z": 12408,
+  "off_known": 0.52
+ },
+ {
+  "name": "prize-31",
+  "group": "prize",
+  "x": 5949,
+  "y": 2711,
+  "z": 13040,
+  "off_known": 0.9
+ },
+ {
+  "name": "prize-32",
+  "group": "prize",
+  "x": 6263,
+  "y": 2896,
+  "z": 12060,
+  "off_known": 1.71
+ },
+ {
+  "name": "prize-33",
+  "group": "prize",
+  "x": 3089,
+  "y": 3798,
+  "z": 13209,
+  "off_known": 0.34
+ },
+ {
+  "name": "prize-34",
+  "group": "prize",
+  "x": 3088,
+  "y": 3860,
+  "z": 12636,
+  "off_known": 0.62
+ },
+ {
+  "name": "prize-35",
+  "group": "prize",
+  "x": 2567,
+  "y": 3398,
+  "z": 12751,
+  "off_known": 1.43
+ }
+]

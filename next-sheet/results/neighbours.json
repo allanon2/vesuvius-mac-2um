@@ -1,0 +1,87 @@
+{
+ "valid": 14161,
+ "example_1203": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 409,
+   "fine": 363
+  },
+  "joint_candidates": 2776,
+  "raw_verified": 1385,
+  "heldout_primary_observable": 366,
+  "heldout_primary_within_20um": 365,
+  "heldout_primary_missing_fine_interval": 31
+ },
+ "real-minus": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 1880,
+   "fine": 1664
+  },
+  "joint_candidates": 11977,
+  "raw_verified": 3581,
+  "heldout_primary_observable": 1055,
+  "heldout_primary_within_20um": 1037,
+  "heldout_primary_missing_fine_interval": 374
+ },
+ "real-plus": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 2953,
+   "fine": 2525
+  },
+  "joint_candidates": 9317,
+  "raw_verified": 2949,
+  "heldout_primary_observable": 739,
+  "heldout_primary_within_20um": 727,
+  "heldout_primary_missing_fine_interval": 239
+ },
+ "depth60um-minus": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 0,
+   "fine": 0
+  },
+  "joint_candidates": 0,
+  "raw_verified": 0,
+  "heldout_primary_observable": 0,
+  "heldout_primary_within_20um": 0,
+  "heldout_primary_missing_fine_interval": 0
+ },
+ "depth60um-plus": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 0,
+   "fine": 0
+  },
+  "joint_candidates": 0,
+  "raw_verified": 0,
+  "heldout_primary_observable": 0,
+  "heldout_primary_within_20um": 0,
+  "heldout_primary_missing_fine_interval": 0
+ },
+ "side1.9mm-minus": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 0,
+   "fine": 0
+  },
+  "joint_candidates": 0,
+  "raw_verified": 0,
+  "heldout_primary_observable": 0,
+  "heldout_primary_within_20um": 0,
+  "heldout_primary_missing_fine_interval": 0
+ },
+ "side1.9mm-plus": {
+  "material_constraint": true,
+  "corrected_positions": {
+   "listed": 0,
+   "fine": 29
+  },
+  "joint_candidates": 0,
+  "raw_verified": 0,
+  "heldout_primary_observable": 0,
+  "heldout_primary_within_20um": 0,
+  "heldout_primary_missing_fine_interval": 0
+ }
+}
