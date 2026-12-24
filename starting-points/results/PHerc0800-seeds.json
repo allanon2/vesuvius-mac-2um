@@ -1,0 +1,578 @@
+[
+ {
+  "name": "random-z7061-0",
+  "group": "random",
+  "x": 7713,
+  "y": 7475,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-0",
+  "group": "fixed",
+  "x": 7035,
+  "y": 4359,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-0",
+  "group": "seedmap",
+  "x": 7111,
+  "y": 4284,
+  "z": 7061,
+  "score": 0.761
+ },
+ {
+  "name": "random-z12149-0",
+  "group": "random",
+  "x": 2921,
+  "y": 6565,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-0",
+  "group": "fixed",
+  "x": 6127,
+  "y": 5431,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-0",
+  "group": "seedmap",
+  "x": 2882,
+  "y": 5056,
+  "z": 12149,
+  "score": 0.848
+ },
+ {
+  "name": "random-z17346-0",
+  "group": "random",
+  "x": 6291,
+  "y": 4135,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-0",
+  "group": "fixed",
+  "x": 6211,
+  "y": 4912,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-0",
+  "group": "seedmap",
+  "x": 6328,
+  "y": 6208,
+  "z": 17346,
+  "score": 0.862
+ },
+ {
+  "name": "random-z7061-1",
+  "group": "random",
+  "x": 6587,
+  "y": 6480,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-1",
+  "group": "fixed",
+  "x": 3245,
+  "y": 4380,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-1",
+  "group": "seedmap",
+  "x": 6589,
+  "y": 1737,
+  "z": 7061,
+  "score": 0.757
+ },
+ {
+  "name": "random-z12149-1",
+  "group": "random",
+  "x": 4392,
+  "y": 8563,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-1",
+  "group": "fixed",
+  "x": 2059,
+  "y": 5288,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-1",
+  "group": "seedmap",
+  "x": 4031,
+  "y": 5696,
+  "z": 12149,
+  "score": 0.845
+ },
+ {
+  "name": "random-z17346-1",
+  "group": "random",
+  "x": 1727,
+  "y": 5415,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-1",
+  "group": "fixed",
+  "x": 2279,
+  "y": 4878,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-1",
+  "group": "seedmap",
+  "x": 4928,
+  "y": 8135,
+  "z": 17346,
+  "score": 0.825
+ },
+ {
+  "name": "random-z7061-2",
+  "group": "random",
+  "x": 7529,
+  "y": 5950,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-2",
+  "group": "fixed",
+  "x": 5190,
+  "y": 5521,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-2",
+  "group": "seedmap",
+  "x": 7106,
+  "y": 5185,
+  "z": 7061,
+  "score": 0.729
+ },
+ {
+  "name": "random-z12149-2",
+  "group": "random",
+  "x": 6493,
+  "y": 8631,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-2",
+  "group": "fixed",
+  "x": 4112,
+  "y": 6486,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-2",
+  "group": "seedmap",
+  "x": 3523,
+  "y": 5440,
+  "z": 12149,
+  "score": 0.845
+ },
+ {
+  "name": "random-z17346-2",
+  "group": "random",
+  "x": 5808,
+  "y": 2909,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-2",
+  "group": "fixed",
+  "x": 4253,
+  "y": 6095,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-2",
+  "group": "seedmap",
+  "x": 6727,
+  "y": 5056,
+  "z": 17346,
+  "score": 0.819
+ },
+ {
+  "name": "random-z7061-3",
+  "group": "random",
+  "x": 8007,
+  "y": 7034,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-3",
+  "group": "fixed",
+  "x": 5196,
+  "y": 1673,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-3",
+  "group": "seedmap",
+  "x": 4534,
+  "y": 4412,
+  "z": 7061,
+  "score": 0.724
+ },
+ {
+  "name": "random-z12149-3",
+  "group": "random",
+  "x": 4106,
+  "y": 3506,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-3",
+  "group": "fixed",
+  "x": 4105,
+  "y": 2432,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-3",
+  "group": "seedmap",
+  "x": 6075,
+  "y": 6975,
+  "z": 12149,
+  "score": 0.844
+ },
+ {
+  "name": "random-z17346-3",
+  "group": "random",
+  "x": 1703,
+  "y": 2513,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-3",
+  "group": "fixed",
+  "x": 4215,
+  "y": 2161,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-3",
+  "group": "seedmap",
+  "x": 5571,
+  "y": 5440,
+  "z": 17346,
+  "score": 0.8
+ },
+ {
+  "name": "random-z7061-4",
+  "group": "random",
+  "x": 2258,
+  "y": 5898,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-4",
+  "group": "fixed",
+  "x": 5194,
+  "y": 7049,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-4",
+  "group": "seedmap",
+  "x": 5952,
+  "y": 2742,
+  "z": 7061,
+  "score": 0.72
+ },
+ {
+  "name": "random-z12149-4",
+  "group": "random",
+  "x": 2415,
+  "y": 3842,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-4",
+  "group": "fixed",
+  "x": 4240,
+  "y": 8023,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-4",
+  "group": "seedmap",
+  "x": 3779,
+  "y": 4673,
+  "z": 12149,
+  "score": 0.843
+ },
+ {
+  "name": "random-z17346-4",
+  "group": "random",
+  "x": 4239,
+  "y": 4296,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-4",
+  "group": "fixed",
+  "x": 4237,
+  "y": 7640,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-4",
+  "group": "seedmap",
+  "x": 4156,
+  "y": 8137,
+  "z": 17346,
+  "score": 0.793
+ },
+ {
+  "name": "random-z7061-5",
+  "group": "random",
+  "x": 4274,
+  "y": 1742,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-5",
+  "group": "fixed",
+  "x": 5200,
+  "y": 3264,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-5",
+  "group": "seedmap",
+  "x": 6465,
+  "y": 2239,
+  "z": 7061,
+  "score": 0.709
+ },
+ {
+  "name": "random-z12149-5",
+  "group": "random",
+  "x": 2497,
+  "y": 2714,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-5",
+  "group": "fixed",
+  "x": 4136,
+  "y": 4035,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-5",
+  "group": "seedmap",
+  "x": 3773,
+  "y": 3903,
+  "z": 12149,
+  "score": 0.809
+ },
+ {
+  "name": "random-z17346-5",
+  "group": "random",
+  "x": 2638,
+  "y": 6819,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-5",
+  "group": "fixed",
+  "x": 4257,
+  "y": 3768,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-5",
+  "group": "seedmap",
+  "x": 2493,
+  "y": 3904,
+  "z": 17346,
+  "score": 0.789
+ },
+ {
+  "name": "random-z7061-6",
+  "group": "random",
+  "x": 5062,
+  "y": 5751,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-6",
+  "group": "fixed",
+  "x": 7893,
+  "y": 4376,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-6",
+  "group": "seedmap",
+  "x": 5950,
+  "y": 4674,
+  "z": 7061,
+  "score": 0.708
+ },
+ {
+  "name": "random-z12149-6",
+  "group": "random",
+  "x": 5323,
+  "y": 8122,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-6",
+  "group": "fixed",
+  "x": 6798,
+  "y": 6046,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-6",
+  "group": "seedmap",
+  "x": 4147,
+  "y": 5188,
+  "z": 12149,
+  "score": 0.807
+ },
+ {
+  "name": "random-z17346-6",
+  "group": "random",
+  "x": 5199,
+  "y": 5931,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-6",
+  "group": "fixed",
+  "x": 7062,
+  "y": 4871,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-6",
+  "group": "seedmap",
+  "x": 3265,
+  "y": 5440,
+  "z": 17346,
+  "score": 0.786
+ },
+ {
+  "name": "random-z7061-7",
+  "group": "random",
+  "x": 7325,
+  "y": 7249,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z7061-7",
+  "group": "fixed",
+  "x": 2686,
+  "y": 4390,
+  "z": 7061,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z7061-7",
+  "group": "seedmap",
+  "x": 6594,
+  "y": 3390,
+  "z": 7061,
+  "score": 0.696
+ },
+ {
+  "name": "random-z12149-7",
+  "group": "random",
+  "x": 4520,
+  "y": 3236,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z12149-7",
+  "group": "fixed",
+  "x": 1884,
+  "y": 5487,
+  "z": 12149,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z12149-7",
+  "group": "seedmap",
+  "x": 3000,
+  "y": 4544,
+  "z": 12149,
+  "score": 0.801
+ },
+ {
+  "name": "random-z17346-7",
+  "group": "random",
+  "x": 3667,
+  "y": 4676,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "fixed-z17346-7",
+  "group": "fixed",
+  "x": 1912,
+  "y": 4946,
+  "z": 17346,
+  "score": 0.0
+ },
+ {
+  "name": "seedmap-z17346-7",
+  "group": "seedmap",
+  "x": 3392,
+  "y": 4799,
+  "z": 17346,
+  "score": 0.785
+ }
+]

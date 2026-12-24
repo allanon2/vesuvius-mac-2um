@@ -1,0 +1,7 @@
+numpy
+scipy
+tifffile
+imagecodecs
+numcodecs
+opencv-python-headless
+scikit-image

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+out/
+*.zarr/
+*.tif
+.DS_Store
