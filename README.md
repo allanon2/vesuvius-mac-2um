@@ -3,10 +3,10 @@
 Three pieces of work from running the [Vesuvius Challenge](https://scrollprize.org) tools on an Apple silicon Mac:
 
 - **[Read a 2.4 µm segment on a Mac](mac-2um-guide.md):** run the released 2 µm ink model on published data, without an NVIDIA GPU, and check your map against the published one.
-- **[Do better starting points give more repeatable traces?](starting-points/README.md):** a controlled test on two scrolls, and a test of whether a repeatable trace is on the right sheet. Scripts and all results included.
+- **[Do better starting points give more repeatable traces?](starting-points/README.md):** a controlled test on three scrolls, a test of whether a repeatable trace is on the right sheet, and a test of villa's sheet lock. Scripts and all results included.
 - **[Find the sheets next to a known one](next-sheet/README.md):** aligning the two scans of PHerc. 0846A around one sheet, then searching for its neighbours.
 
-Neither reads new text.
+None of them reads new text.
 
 ## Licence
 
