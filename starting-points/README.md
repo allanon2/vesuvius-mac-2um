@@ -52,7 +52,24 @@ Neighbouring sheets are about 14 voxels apart, so we count a point as on the kno
 - **Keeping only the part the restarts reproduce doesn't make it safe either:** 56% of those points were on the known sheet, against 40% of the rest.
 - **Pass marks, set beforehand and both missed:** at least 80% of the traces scoring 70% or more stay on the sheet for 90% of their area (2 of 13 did); at least 95% of reproduced points on the sheet.
 - **Those marks were too strict, which we found afterwards:** the surface prediction itself is within 5 voxels of these sheets at only 81 to 84% of points. The last column of the table doesn't depend on them, but we chose it after seeing the results. It also counts traces that lie mostly further than 40 voxels away.
-- **Limits:** one scroll. Points without a predicted surface within 3 voxels were skipped (31 of 120), which favours easier places. The known sheets are strong references, not perfect ones. The starting points were not chosen by seedmap, so this says nothing about seedmap.
+- **Limits:** one scroll. Points without a predicted surface within 3 voxels were skipped (31 of 120), which favours easier places. The known sheets are strong references, not perfect ones. The starting points were not chosen by seedmap; the next section looks at seedmap.
+
+## Do seedmap's higher-scoring spots keep a trace on the right sheet? Not confirmed
+
+The tests above leave a gap: seedmap's traces are more repeatable, but are they more often *right*? On the same two known sheets we compared starting points in blocks that seedmap's score rates highly (the top quarter on each sheet) with points in random blocks. The points are new, one trace each.
+
+| Share of the trace on the known sheet | High score | Random | Difference (95% interval) |
+|---|---|---|---|
+| First test (48 points per group) | 53.4% | 42.6% | +10.8 points (0.9 to 20.7) |
+| Repeat on new points (54 per group) | 50.4% | 42.7% | **+7.7 points (-1.7 to 17.0)** |
+| Both tests together | 51.8% | 42.6% | +9.0 points (2.4 to 15.7) |
+
+- **Pass mark, set before each test:** at least 10 points, with the interval above 0. The first test passed only just, so we repeated it on new points, having decided that the repeat had to pass on its own. It didn't, so we don't claim the gain.
+- **Our reading:** probably a small real gain. Both sheets point the same way in both tests.
+- **It avoids bad traces rather than making excellent ones** (noticed afterwards): 29 of 102 high-score traces were mostly on another sheet, against 53 of 102 random ones. At least three quarters right: 21 of 102 in each group.
+- **Even from the better spots only about half of a trace is right,** so a good starting point is not enough.
+- **This tests seedmap's score, not its own picks.** We placed every point on the known sheet ourselves, which seedmap can't do, and no block on the awarded sheet reaches the score its picks usually have. One scroll, two sheets.
+- The idea came from a look at the 60 earlier points, where the score went with the share on the known sheet (rank correlation 0.49, 95% interval 0.23 to 0.71). None of those points is used here.
 
 ## Does villa's sheet lock keep traces on the right sheet? No clear difference here
 
@@ -116,6 +133,13 @@ The sheet-lock test takes the same variables plus a `TRACER` from a build that i
 
 ```bash
 ./run_sheet_lock.sh 60 9
+```
+
+The test of seedmap's score on the known sheets uses the first tracer (`a546cf2`) again:
+
+```bash
+./run_seed_known.sh results/seedmap-known-seeds.json 10     # first test
+./run_seed_known.sh results/seedmap-known-seeds2.json 10    # repeat
 ```
 
 `results/` holds the starting points and the score of every trace, with the second 0846A run in `PHerc0846A-score-run2.json`. Coordinates are x, y, z in voxels of the surface prediction.
