@@ -12,7 +12,7 @@ None of them reads new text.
 
 Our text and code are under the [MIT licence](LICENSE). One function is ported from another MIT project: see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
-The scroll data and the ink maps in `mac-2um-guide.png` are **not** MIT, and nor is anything here derived from that data, such as the coordinates in `starting-points/results/` and `next-sheet/results/`. They come from the Vesuvius Challenge under
+The scroll data, the ink maps in `mac-2um-guide.png` and the scan slice in `starting-points/repeatable-slip.png` are **not** MIT, and nor is anything here derived from that data, such as the coordinates in `starting-points/results/` and `next-sheet/results/`. They come from the Vesuvius Challenge under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [citation and licence notes](https://scrollprize.org/data#how-to-cite).
 
 > Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. *Vesuvius Challenge - CT Scans of Herculaneum Papyri*. Vesuvius Challenge.

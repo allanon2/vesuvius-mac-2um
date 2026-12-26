@@ -49,6 +49,10 @@ Neighbouring sheets are about 14 voxels apart, so we count a point as on the kno
 
 ![Restart score against the share of the trace on the known sheet, 57 traces](known-sheet.png)
 
+![A slice through the scan, alone and with the known sheet, one trace and its restarts drawn on it: the trace and its restarts leave the known sheet together](repeatable-slip.png)
+
+*One trace on PHerc. 0846A. It scored 0.94 on the restart check, but only 54% of it is on the known sheet: the restarted traces leave the sheet along the same path. We chose this example and slice to show the slip clearly; it isn't a typical case.*
+
 - **Keeping only the part the restarts reproduce doesn't make it safe either:** 56% of those points were on the known sheet, against 40% of the rest.
 - **Pass marks, set beforehand and both missed:** at least 80% of the traces scoring 70% or more stay on the sheet for 90% of their area (2 of 13 did); at least 95% of reproduced points on the sheet.
 - **Those marks were too strict, which we found afterwards:** the surface prediction itself is within 5 voxels of these sheets at only 81 to 84% of points. The last column of the table doesn't depend on them, but we chose it after seeing the results. It also counts traces that lie mostly further than 40 voxels away.
